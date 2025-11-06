@@ -1,16 +1,34 @@
-# React + Vite
+🌍 World Atlas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to World Atlas, an interactive platform to explore countries across the globe! This website provides detailed information about every country including capitals, population, currencies, languages, flags, and more—all in a clean, user-friendly interface. Perfect for students, travelers, and geography enthusiasts.
 
-Currently, two official plugins are available:
+* Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Country Details: Capital, population, region, subregion, currencies, languages.
 
-## React Compiler
+Flag Display: See the flag of each country instantly.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Search Functionality: Quickly search for any country by name.
 
-## Expanding the ESLint configuration
+Responsive Design: Fully optimized for desktops, tablets, and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Modern UI/UX: Smooth navigation and easy-to-read layouts for better user experience.
+
+* Technologies Used
+
+HTML, CSS & JavaScript: Core web technologies for structure, styling, and interactivity.
+
+React.js – For building a dynamic, interactive user interface.
+
+REST APIs: Fetch live country data dynamically.
+
+
+* How to Use
+
+Open the website in your browser.
+
+Browse the interactive world map or use the search bar to find a country.
+
+Click on a country to see detailed information and its flag.
+
+Enjoy exploring the world from the comfort of your screen!
