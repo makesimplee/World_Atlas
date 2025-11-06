@@ -1,0 +1,17 @@
+[
+    {
+        "icon":"icon1",
+        "title":"Find Us:",
+        "details":"Bhopal,Madhya Pradesh"
+    },
+      {
+      "icon": "icon2",
+        "title":"Call Us:",
+        "details":"7470995492"
+    },
+    {
+          "icon":"icon3",
+        "title":"Mail Us:",
+        "details":"vartikadubey789@gmail.com"
+    }
+]
